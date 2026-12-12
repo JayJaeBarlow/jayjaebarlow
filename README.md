@@ -54,4 +54,4 @@ Most ideas fail these tests, and I publish the honest nulls.
 
 ### Connect
 
-[Website](https://jayjaebarlow.info/) · [LinkedIn](https://www.linkedin.com/in/jay-jae-barlow-a54245250)
+[LinkedIn](https://www.linkedin.com/in/jay-jae-barlow-a54245250)
