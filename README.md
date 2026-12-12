@@ -1,57 +1,57 @@
-# Hi there, I'm Jay Jae Barlow! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+# Jay Jae Barlow
 
-### 👨‍💻 AI & Data Science Student
-**[jayjaebarlow.info](https://jayjaebarlow.info/)**
+**Royal Navy · Training & assurance · Validation-first quantitative research and AI-directed software**
 
-I bridge the gap between complex **Artificial Intelligence** models and robust **Full-Stack** applications. Passionate about building scalable, intelligent systems that solve real-world problems.
+I serve in the Royal Navy, working on training and assurance for maritime systems. In my own time I design and build research tools and software, working with AI coding agents. I write the spec, set the rules, and check the results.
 
----
-
-### 🛠️ Tech Stack
-
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**AI & Data Science**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Web Development**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+> If a result can't beat a random control, it doesn't ship.
 
 ---
 
-### 📊 GitHub Stats
+### What I work on
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="180" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="180" alt="languages" />
-</div>
+**Quantitative research.** I run sports-exchange, futures and crypto studies built to resist self-deception:
+- pre-registered hypotheses and sealed, single-use holdouts;
+- power analysis (minimum detectable effect) before any test;
+- multiple-testing control (deflated Sharpe ratio, White's Reality Check, FDR);
+- random-entry, shuffle and oracle controls;
+- leak audits for look-ahead and survivorship bias.
 
----
+Most ideas fail these tests, and I publish the honest nulls.
 
-### 📫 Connect with me.
+**AI-directed software development.** I specify, direct and verify work by Claude Code and Codex agents:
+- multi-agent research builds with independent cross-checks;
+- MCP tool servers;
+- Cloudflare edge apps (Workers, D1, R2, Access);
+- GIS tooling (OS grid, GeoJSON/DXF exports).
 
-<div align="center">
-<a href="https://jayjaebarlow.info/" target="_blank">
-<img src="https://img.shields.io/badge/Website-jayjaebarlow.info-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website">
-</a>
-<a href="https://linkedin.com/in/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:your-email@example.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-</div>
+### Selected work (case studies in preparation)
+
+- **Racing research platform:** falsification of popular Betfair strategies on 1M+ runners, plus an order-book fill and markout study with oracle controls.
+- **Strategy validation engine:** walk-forward gates, a trial ledger feeding the deflated Sharpe ratio, prop-evaluation path simulation, and a Numba kernel 26× faster with bit-identical results.
+- **Replication study:** an out-of-sample test of a published football-betting paper, with a random control that changed the conclusion.
+- **Event-operations GIS planner:** an OS grid map workspace with council-ready PDF and DXF exports, used for a real event.
+- **MCP servers:** small tool servers connecting AI assistants to external models and YouTube transcripts.
+
+### Tools I use
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Currently building
+
+- Mathematics and statistics foundations
+- Docker and Linux
+- A hand-written research project (no AI-generated code), to stand next to the AI-directed work
+
+### Connect
+
+[Website](https://jayjaebarlow.info/) · [LinkedIn](https://www.linkedin.com/in/jay-jae-barlow-a54245250)
