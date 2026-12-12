@@ -1,56 +1,59 @@
 # Jay Jae Barlow
 
-**Royal Navy · Training & assurance · Validation-first quantitative research and AI-directed software**
+**Royal Navy · Training & assurance · Quantitative modelling, machine learning and AI-directed software**
 
-I serve in the Royal Navy, working on training and assurance for maritime systems. In my own time I design and build research tools and software, working with AI coding agents. I write the spec, set the rules, and check the results.
+I serve in the Royal Navy, working in training and assurance. Outside work I build analytical tools and software, working with AI coding agents. I set the requirements, design the tests and check the results.
 
-> If a result can't beat a random control, it doesn't ship.
+> A model is only as good as the test it survives.
 
 ---
 
-### What I work on
+### What I'm building towards
 
-**Quantitative research.** I run sports-exchange, futures and crypto studies built to resist self-deception:
-- pre-registered hypotheses and sealed, single-use holdouts;
-- power analysis (minimum detectable effect) before any test;
-- multiple-testing control (deflated Sharpe ratio, White's Reality Check, FDR);
-- random-entry, shuffle and oracle controls;
-- leak audits for look-ahead and survivorship bias.
+- **AI and autonomy assurance:** testing whether models and autonomous systems actually do what they claim
+- **Data engineering:** reliable pipelines for large, messy time-series data
+- **Applied machine learning:** with a mathematics and statistics foundation to match
 
-Most ideas fail these tests, and I publish the honest nulls.
+### Experience so far
 
-**AI-directed software development.** I specify, direct and verify work by Claude Code and Codex agents:
-- multi-agent research builds with independent cross-checks;
-- MCP tool servers;
-- Cloudflare edge apps (Workers, D1, R2, Access);
-- GIS tooling (OS grid, GeoJSON/DXF exports).
+**Quantitative modelling and validation**
+- Statistical models of uncertain outcomes: probability models, Monte Carlo simulation, time-series forecasting
+- Validation design: walk-forward testing, pre-registered hypotheses, sealed holdout data, power analysis and multiple-testing control
+- Bias auditing: finding and fixing look-ahead and survivorship errors
 
-### Selected work (case studies in preparation)
+**Machine learning**
+- Gradient-boosted models with walk-forward evaluation, leakage control and calibration checks
+- Running quantised models locally on a single GPU
 
-- **Racing research platform:** falsification of popular Betfair strategies on 1M+ runners, plus an order-book fill and markout study with oracle controls.
-- **Strategy validation engine:** walk-forward gates, a trial ledger feeding the deflated Sharpe ratio, prop-evaluation path simulation, and a Numba kernel 26× faster with bit-identical results.
-- **Replication study:** an out-of-sample test of a published football-betting paper, with a random control that changed the conclusion.
-- **Event-operations GIS planner:** an OS grid map workspace with council-ready PDF and DXF exports, used for a real event.
-- **MCP servers:** small tool servers connecting AI assistants to external models and YouTube transcripts.
+**Data engineering and performance**
+- Pipelines over hundreds of millions of records
+- Vendor data checked against reference sources
+- Numerical code sped up 26× with bit-identical results
 
-### Tools I use
+**AI-directed software**
+- Multi-agent builds with independent cross-checks
+- MCP tool servers
+- Cloudflare edge applications
+- A GIS planning tool with Ordnance Survey grid references and DXF export, used for a real event
+
+### Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-### Currently building
+### Currently learning
 
-- Mathematics and statistics foundations
-- Docker and Linux
-- A hand-written research project (no AI-generated code), to stand next to the AI-directed work
+- Mathematics and statistics, towards a technical MSc
+- Docker, Linux and cloud infrastructure
+- Writing a research project entirely by hand, to sit alongside the AI-directed work
 
 ### Connect
 
